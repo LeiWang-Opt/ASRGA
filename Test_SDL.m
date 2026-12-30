@@ -78,9 +78,6 @@ for i = 1 : num_ps
     f_RSSD = problem(xRSSD, -1);
     f_opt = problem(xopt, -1);
 
-    out_RSSD.error = out_RSSD.error ./ ...
-        sqrt(9999 * (0 : out_RSSD.iter - 1) / (out_RSSD.iter - 1) + 1)';
-
     %%
 
     legend_algos = {'ASRGA', 'RSSD'};
